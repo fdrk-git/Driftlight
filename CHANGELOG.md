@@ -8,11 +8,33 @@ All notable changes to *Driftlight*, newest first.
 
 | Version | Date | Status | Summary |
 |---|---|---|---|
+| v0.0.7 | 2026-11-30 | Pre-alpha | Sounds and music with a new Music and ambience setting, and new pop and ring effects for harvests and planting |
 | v0.0.6 | 2026-11-28 | Pre-alpha | A pen that grows with a new Bigger pen button, and farm ground that fades into the meadow, with plots that connect above and below each other |
 | v0.0.5 | 2026-11-28 | Pre-alpha | A cosier farm: a fairy-light fence, a new bee-bot helper drone, a forest of tree houses and giant mushrooms that glows at night, and plots you place where you want. Cinderrift is out for now |
 | v0.0.4 | 2026-11-26 | Pre-alpha | A second planet, the lava world Cinderrift, with its own crops and animals, and a Planets button to travel between planets |
 | v0.0.3 | 2026-11-26 | Pre-alpha | A new look: one pixel size for every picture, sharp pixels on screen, and a rebuilt helper drone with five moods |
 | v0.0.1 | 2026-11-25 | Pre-alpha | The first version: a farm on a faraway planet, with a helper drone, a corner view and a full-screen view, for Windows and Mac |
+
+---
+
+## v0.0.7 · 2026-11-30 · Pre-alpha
+
+The farm gets a voice and some sparkle.
+
+### Highlights
+
+- **Sounds:** every crop has its own harvest sound and its own planting thud, and the puffball and the mossback have their own voices. Buying something rings a chime (a different one for a plain item, a plot, a bigger pen and a better drone). The full view whooshes open and closed, "Welcome back" has a short melody, picking a seed ticks, and the drone whirrs softly when it starts a job. The drone's own harvests and plantings are quieter than yours.
+- **Ambience and music:** soft wind, crickets that come out as it gets dark, and a calm music loop of about a minute. A new **Music and ambience** tick box in Settings turns them off, and the volume slider and Mute still cover everything. All of it is made inside the game from simple waves, so there are no recordings.
+- **Harvest pops:** each crop and each animal's goods pops in its own colours: cyan for glowcap, orange, pink and green for spiralvine, purple and cyan for prismfern, gold for puffball and green for mossback. The drone's pops are calmer.
+- **Planting ring:** a ring of green light spreads over the soil when a seed goes in.
+- Small fixes: text with the letter C no longer looks like an O, and the shop's drone button just says "Drone" so all five shop buttons fit.
+
+### Good to know
+
+- Saves from earlier versions carry over.
+- The sounds and the music are new, and the volume is a first guess. The game sits beside your work, so everything is kept quiet. Tell us if anything is too loud, too quiet or annoying.
+- The Windows build has not been tried on a real Windows computer yet.
+- The builds aren't signed yet, so Windows warns the first time you open the game. The [README](https://github.com/fdrk-git/Driftlight#why-does-windows-show-a-warning) explains why and how to get past it.
 
 ---
 

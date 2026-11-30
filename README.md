@@ -47,7 +47,7 @@ harmful.
 To be careful:
 
 - Only download Driftlight from this repository's [Releases](../../releases) page.
-- Each release lists a SHA-256 checksum for its zip. In PowerShell, run `Get-FileHash .\Driftlight-v0.0.6-Windows.zip`
+- Each release lists a SHA-256 checksum for its zip. In PowerShell, run `Get-FileHash .\Driftlight-v0.0.7-Windows.zip`
   (with the file name you downloaded) and check that the long code is the same as the one on the release page.
 - If you would rather not run it, close the blue screen: nothing has been started.
 
@@ -68,8 +68,8 @@ The farm plays itself. Everything below is optional.
 | Drag an empty spot in the corner | Moves the window |
 | Close the game | The farm keeps growing for up to 8 hours. When you open the game again, a "Welcome back" panel says how much light it brought |
 
-The game saves on its own. Settings change the size of the corner window and the volume, and let you turn off the growing
-animation if the full view should just fade in.
+The game saves on its own. Settings change the size of the corner window and the volume, and let you turn off the music and
+ambience, or the growing animation if the full view should just fade in.
 
 ## The planet: Mossrill
 
